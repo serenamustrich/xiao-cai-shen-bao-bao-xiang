@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 游戏图标 - 彩色游戏手柄 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    
+    <!-- 游戏手柄主体 -->
+    <path
+        android:fillColor="#4FC3F7"
+        android:pathData="M32,8 C20,8 12,16 12,28 C12,40 20,48 32,48 C44,48 52,40 52,28 C52,16 44,8 32,8 Z"/>
+    
+    <!-- 手柄左侧圆形握把 -->
+    <path
+        android:fillColor="#039BE5"
+        android:pathData="M18,32 A8,8 0 1,1 18,16 A8,8 0 1,1 18,32 Z"/>
+    
+    <!-- 手柄右侧圆形握把 -->
+    <path
+        android:fillColor="#039BE5"
+        android:pathData="M46,32 A8,8 0 1,1 46,16 A8,8 0 1,1 46,32 Z"/>
+    
+    <!-- 十字方向键 -->
+    <path
+        android:fillColor="#0277BD"
+        android:pathData="M20,22 L24,22 L24,20 L28,20 L28,24 L24,24 L24,22 L20,22 Z"/>
+    <path
+        android:fillColor="#0277BD"
+        android:pathData="M20,26 L24,26 L24,28 L20,28 Z"/>
+    <path
+        android:fillColor="#0277BD"
+        android:pathData="M24,26 L28,26 L28,28 L24,28 Z"/>
+    <path
+        android:fillColor="#0277BD"
+        android:pathData="M20,24 L24,24 L24,28 L20,28 Z"/>
+    <path
+        android:fillColor="#0277BD"
+        android:pathData="M24,22 L28,22 L28,28 L24,28 Z"/>
+    
+    <!-- 按钮A -->
+    <path
+        android:fillColor="#FF5722"
+        android:pathData="M40,24 A4,4 0 1,1 40,32 A4,4 0 1,1 40,24 Z"/>
+    
+    <!-- 按钮B -->
+    <path
+        android:fillColor="#FFEB3B"
+        android:pathData="M46,30 A4,4 0 1,1 46,38 A4,4 0 1,1 46,30 Z"/>
+        
+</vector>

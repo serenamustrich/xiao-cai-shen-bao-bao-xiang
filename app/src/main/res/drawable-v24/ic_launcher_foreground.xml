@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 小财神百宝箱App Logo - 前景图标 -->
+<!-- 设计理念：金元宝造型，代表"财富/财神"主题 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- 金元宝主体 -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M54,25 C35,25 28,40 28,54 C28,75 40,83 54,83 C68,83 80,75 80,54 C80,40 73,25 54,25 Z"/>
+    
+    <!-- 元宝顶部高光 -->
+    <path
+        android:fillColor="#FFC107"
+        android:pathData="M35,45 C35,35 42,30 54,30 C66,30 73,35 73,45 C73,50 68,52 54,52 C40,52 35,50 35,45 Z"/>
+    
+    <!-- 元宝中间圆形 -->
+    <path
+        android:fillColor="#FFA000"
+        android:pathData="M40,50 A14,14 0 1,1 68,50 A14,14 0 1,1 40,50 Z"/>
+    
+    <!-- 铜钱方孔 -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M48,44 L60,44 L60,56 L48,56 Z"/>
+    
+    <!-- 方孔内框 -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M50,47 L58,47 L58,53 L50,53 Z"/>
+    
+    <!-- 高光 -->
+    <path
+        android:fillColor="#FFECB3"
+        android:pathData="M34,38 L42,32 L44,40 L38,42 Z"/>
+        
+</vector>

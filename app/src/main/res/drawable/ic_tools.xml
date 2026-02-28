@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 工具图标 - 扳手和齿轮 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    
+    <!-- 齿轮主体 -->
+    <path
+        android:fillColor="#FFB74D"
+        android:pathData="M32,8 L34,12 L30,12 L32,8 Z"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M32,8 C42,8 50,16 50,26 C50,36 42,44 32,44 C22,44 14,36 14,26 C14,16 22,8 32,8 Z"/>
+    
+    <!-- 齿轮齿 -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M26,10 L38,10 L38,14 L26,14 Z"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M26,50 L38,50 L38,54 L26,54 Z"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M10,26 L14,26 L14,38 L10,38 Z"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M50,26 L54,26 L54,38 L50,38 Z"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M16,16 L20,14 L24,20 L18,22 Z"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M40,44 L44,42 L48,48 L42,50 Z"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M16,48 L20,50 L18,44 L14,42 Z"/>
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M44,14 L48,16 L46,22 L42,20 Z"/>
+    
+    <!-- 齿轮中心孔 -->
+    <path
+        android:fillColor="#FFF8E1"
+        android:pathData="M32,22 A4,4 0 1,1 32,30 A4,4 0 1,1 32,22 Z"/>
+    
+    <!-- 扳手 -->
+    <path
+        android:fillColor="#78909C"
+        android:pathData="M36,28 L40,32 L52,44 L56,40 L44,28 Z"/>
+    <path
+        android:fillColor="#607D8B"
+        android:pathData="M36,28 L32,24 L28,28 L32,32 Z"/>
+        
+</vector>
